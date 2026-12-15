@@ -1,5 +1,7 @@
 # Palmy Flask Business
 
+![Palmy Flask Business Icon](assets/business-icon.jpg)
+
 ![Palmy Flask Business](https://img.shields.io/badge/Palmy%20Flask-Business-purple)
 ![Owner](https://img.shields.io/badge/Owner-Jayden%20Imel-blue)
 ![Software Developer](https://img.shields.io/badge/Software-Developer-green)
