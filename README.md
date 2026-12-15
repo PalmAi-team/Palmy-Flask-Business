@@ -1,40 +1,34 @@
 # Palmy Flask Business
 
-Full multi-page business website — **not a landing page**.
+![Palmy Flask Business](https://img.shields.io/badge/Palmy%20Flask-Business-purple)
+![Owner](https://img.shields.io/badge/Owner-Jayden%20Imel-blue)
+![Software Developer](https://img.shields.io/badge/Software-Developer-green)
+![Website Developer](https://img.shields.io/badge/Website-Developer-orange)
+![Designer](https://img.shields.io/badge/Designer-pink)
+![Gamer](https://img.shields.io/badge/Gamer-red)
+![Florida](https://img.shields.io/badge/Gulf%20Breeze-Florida-teal)
 
-🌐 **Live:** https://palmai-team.github.io/Palmy-Flask-Business/
-📧 **Contact:** [palmyflask@outlook.com](mailto:palmyflask@outlook.com)
-📍 **Location:** Gulf Breeze, Florida
+## Palmy Flask Studio and Palmy Flask Business
+
+Full professional business website and requirements — **not a landing page**.
+
+- **Owner:** Jayden Imel — software developer, website developer, designer, gamer
+- **Contact:** [palmyflask@outlook.com](mailto:palmyflask@outlook.com)
+- **Location:** Gulf Breeze, Florida
+- **Website:** https://palmai-team.github.io/Palmy-Flask-Business/
+- **Requirements:** https://palmai-team.github.io/Business-Requirements/
+
+## What is the business?
+Collectibles (Pokémon/NFL cards, Lego, plushies, Funko Pops, keychains, posters), pickup trucks, cowboy boots & hats, websites, apps and media.
 
 ## Pages
-- Home
-- About
-- Services
-- Products
-- Collectibles
-- Trucks
-- Contact
-- FAQ
-- Privacy
-- Terms
+Home · About · Services · Products · Collectibles · Trucks · Contact · FAQ · Privacy · Terms · Email Template
 
-## Business
-- Collectibles: Pokémon/NFL cards, Lego, plushies, Funko Pops, keychains, posters
-- Pickup trucks: Truck Hour, Palmy Flask, featured Gabe Farrell Productions
-- Cowboy boots and hats
-- Websites, apps and media
+## Folders
+docs · legal · security · compliance · business-requirements · professional-requirements · required-md · css · js · pages
 
-## Structure
-```
-index.html
-pages/   about, services, products, collectibles, trucks, contact, faq, privacy, terms
-css/     style.css
-js/      app.js
-docs/
-```
-
-## Run locally
-Open `index.html` in a browser, or serve the folder with any static server.
+## Contact owner / staff
+Email [palmyflask@outlook.com](mailto:palmyflask@outlook.com) using the professional email template in EMAIL-TEMPLATE.md.
 
 ## License
-See LICENSE.md
+See LICENSE.md — Palmy Flask Studio and Palmy Flask Business.
