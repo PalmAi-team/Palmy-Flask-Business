@@ -2,6 +2,7 @@
 
 Palmy Flask Studio
 Palmy Flask Business
+Palmy Flask LLC
 PalmAi
 Truck Hour
 Palmy Cowboy
