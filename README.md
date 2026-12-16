@@ -34,3 +34,5 @@ Email [palmyflask@outlook.com](mailto:palmyflask@outlook.com) using the professi
 
 ## License
 See LICENSE.md — Palmy Flask Studio and Palmy Flask Business.
+
+[RELEASE.md](RELEASE.md)
