@@ -39,3 +39,18 @@ See LICENSE.md — Palmy Flask Studio and Palmy Flask Business.
 
 ## Release (EXE)
 palmAi v0.1.0-alpha: https://github.com/iimel3952-sketch/ai/releases/tag/v0.1.0-alpha
+
+## About
+Palmy Flask Business — collectibles, pickup trucks, Texas country music, AI tools.
+Owner Jayden Imel, software developer, website developer, designer, gamer.
+
+## Links
+- Website: https://palmai-team.github.io/Palmy-Flask-Business/
+- Customer: https://palmai-team.github.io/Palmy-Flask-Customer/
+- PalmAiCodex: https://github.com/PalmAi-team/palmAiCodex
+- Business Requirements: https://github.com/PalmAi-team/Business-Requirements
+- Email: palmyflask@outlook.com
+- WhatsApp: https://wa.me/13412043164
+
+## Services
+Collectibles retail, truck media, website/app development, AI tools, customer support.
