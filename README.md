@@ -36,3 +36,6 @@ Email [palmyflask@outlook.com](mailto:palmyflask@outlook.com) using the professi
 See LICENSE.md — Palmy Flask Studio and Palmy Flask Business.
 
 [RELEASE.md](RELEASE.md)
+
+## Release (EXE)
+palmAi v0.1.0-alpha: https://github.com/iimel3952-sketch/ai/releases/tag/v0.1.0-alpha
